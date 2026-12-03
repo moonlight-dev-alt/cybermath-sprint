@@ -1,0 +1,34 @@
+.glossary-search-card{background:white;border:1px solid #ebdfe7;border-radius:17px;padding:25px 28px;box-shadow:0 3px 14px #67536d06}
+.glossary-search-card>label{display:block;color:#92536f;font-size:15px;font-weight:700;margin-bottom:12px}
+.glossary-search-box{display:flex;align-items:center;gap:12px;border:1px solid #dfc2d0;border-radius:12px;background:#fffbfd;padding:5px 6px 5px 16px}
+.glossary-search-box:focus-within{outline:2px solid #d89fb9;outline-offset:2px;background:white}
+.glossary-search-box>svg{width:22px;height:22px;stroke:#b97797;fill:none;stroke-width:1.6;flex-shrink:0}
+.glossary-search-box input{min-width:0;flex:1;border:0;background:transparent;color:#38343a;font:inherit;font-size:16px;line-height:1.6;padding:10px 0;outline:none!important;box-shadow:none}
+.glossary-search-box input::placeholder{color:#a48b9b}
+.glossary-search-box input::-webkit-search-cancel-button{display:none}
+.glossary-search-box button{font-size:14px;padding:9px 15px;border-color:#efdee7;color:#a04f75}
+.glossary-popular{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:17px 0 0}
+.glossary-popular>span{font-size:13px;color:#9d8a98;margin-right:2px}
+.glossary-popular button{font-size:13px;line-height:1.5;padding:5px 12px;border-radius:20px;background:#fff4f8;border:1px solid #f3e3eb;color:#9d5678}
+.glossary-help{font-size:13px;color:#93828f;line-height:1.8;margin:13px 0 0}
+.glossary-categories{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0 18px}
+.glossary-categories button{font-size:14px;padding:10px 14px;line-height:1.6;border-color:#e8e0e9;display:flex;align-items:center;gap:9px}
+.glossary-categories button span{font-size:12px;color:#a48f9d}
+.glossary-categories button.active{background:#b63e68;color:white;border-color:#b63e68}
+.glossary-categories button.active span{color:#ffe9f1}
+.glossary-result-line{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:0 0 16px;font-size:14px;color:#87778a}
+.glossary-result-line p{margin:0;line-height:1.8}
+.glossary-result-line strong{color:#b63e68;font-weight:700}
+.glossary-result-line>span{font-size:12px;color:#9c8a9d}
+.glossary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;align-items:start}
+.glossary-item{background:white;border:1px solid #eae2eb;border-radius:15px;padding:24px 25px;min-width:0;box-shadow:0 3px 14px #67536d04;scroll-margin-top:20px}
+.glossary-item-meta{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px;font-size:12px;line-height:1.7;color:#a0899b}
+.glossary-item-meta>span:first-child{color:#a36583}
+.glossary-item h2{font-size:19px;line-height:1.7;font-weight:700;margin:0 0 10px;color:#a8416b;overflow-wrap:anywhere}
+.glossary-item p{font-size:16px;line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:#38343a}
+.glossary-source{font-size:13px;line-height:1.9;color:#8b7c8e;background:#f0edf4;padding:20px 24px;border-radius:12px;margin-top:25px}
+.glossary-source strong{font-size:14px;color:#96718c;font-weight:600}.glossary-source p{margin:8px 0 0}
+.glossary-home-link{margin-top:10px;display:inline-block;color:#a54e74;font-size:13px;text-decoration:underline;text-underline-offset:4px}
+.glossary-modal-link{margin:10px 0 17px;font-size:14px}
+@media(max-width:850px){nav{gap:19px}.glossary-grid{gap:13px}.glossary-item{padding:21px}.glossary-item h2{font-size:18px}}
+@media(max-width:640px){header{height:auto;min-height:96px;flex-wrap:wrap;padding:12px 16px 0;gap:5px}header .brand{font-size:14px;width:100%;height:24px}header .brand>span:last-child{max-width:none}header .logo{font-size:22px}nav{width:100%;height:42px;justify-content:space-between;gap:6px;margin:0;overflow:visible}nav a{font-size:13px;padding:9px 0}main{min-height:calc(100vh - 160px)}.glossary-search-card{padding:20px 17px}.glossary-search-card>label{font-size:14px}.glossary-search-box{gap:8px;padding-left:11px}.glossary-search-box>svg{width:18px;height:18px}.glossary-search-box input{font-size:16px}.glossary-search-box button{padding:9px 11px;font-size:13px}.glossary-popular{gap:7px}.glossary-popular button{font-size:12px;padding:5px 10px}.glossary-help{font-size:12px}.glossary-categories{margin:20px 0 14px;gap:7px}.glossary-categories button{font-size:13px;padding:8px 11px;gap:7px}.glossary-grid{grid-template-columns:1fr;gap:13px}.glossary-item{padding:21px 19px}.glossary-item h2{font-size:18px}.glossary-item p{font-size:16px}.glossary-result-line>span{display:none}.glossary-result-line{font-size:13px}.glossary-source{padding:19px;font-size:12px}.glossary-source strong{font-size:13px}}
